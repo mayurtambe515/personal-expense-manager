@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "date": "2026-08-01",
+    "category": "Food",
+    "description": "Lunch at cafe",
+    "amount": 220.0,
+    "type": "Expense"
+  },
+  {
+    "id": 2,
+    "date": "2026-08-02",
+    "category": "Salary",
+    "description": "August salary",
+    "amount": 40000.0,
+    "type": "Income"
+  },
+  {
+    "id": 4,
+    "date": "2026-08-05",
+    "category": "Food",
+    "description": "Groceries",
+    "amount": 1200.0,
+    "type": "Expense"
+  }
+]

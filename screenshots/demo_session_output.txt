@@ -1,0 +1,309 @@
+Welcome to Personal Expense Manager!
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 1
+
+-- Add Record --
+Date (YYYY-MM-DD): 2026-08-01
+Category: Food
+Description: Lunch at cafe
+Amount: 180
+Type (Expense/Income): Expense
+Added successfully: [1] 2026-08-01 | Food            | Lunch at cafe             | -180.00 (Expense)
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 1
+
+-- Add Record --
+Date (YYYY-MM-DD): 2026-08-02
+Category: Salary
+Description: August salary
+Amount: 40000
+Type (Expense/Income): Income
+Added successfully: [2] 2026-08-02 | Salary          | August salary             | +40000.00 (Income)
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 1
+
+-- Add Record --
+Date (YYYY-MM-DD): 2026-08-03
+Category: Travel
+Description: Bus pass
+Amount: 500
+Type (Expense/Income): Expense
+Added successfully: [3] 2026-08-03 | Travel          | Bus pass                  | -500.00 (Expense)
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 1
+
+-- Add Record --
+Date (YYYY-MM-DD): 2026-08-05
+Category: Food
+Description: Groceries
+Amount: 1200
+Type (Expense/Income): Expense
+Added successfully: [4] 2026-08-05 | Food            | Groceries                 | -1200.00 (Expense)
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 2
+[1] 2026-08-01 | Food            | Lunch at cafe             | -180.00 (Expense)
+[2] 2026-08-02 | Salary          | August salary             | +40000.00 (Income)
+[3] 2026-08-03 | Travel          | Bus pass                  | -500.00 (Expense)
+[4] 2026-08-05 | Food            | Groceries                 | -1200.00 (Expense)
+(4 record(s))
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 5
+
+Category to filter by: Food
+[1] 2026-08-01 | Food            | Lunch at cafe             | -180.00 (Expense)
+[4] 2026-08-05 | Food            | Groceries                 | -1200.00 (Expense)
+(2 record(s))
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 10
+
+-- Category-wise Expense Totals --
+Food                 : 1380.00
+Travel               : 500.00
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 12
+
+Total Income   : 40000.00
+Total Expense  : 1880.00
+Net Balance    : 38120.00
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 3
+
+-- Update Record --
+Record ID to update: 1
+Leave a field blank to keep its current value.
+New Date (YYYY-MM-DD): 
+New Category: 
+New Description: 
+New Amount: 220
+New Type (Expense/Income): 
+Updated: [1] 2026-08-01 | Food            | Lunch at cafe             | -220.00 (Expense)
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 2
+[1] 2026-08-01 | Food            | Lunch at cafe             | -220.00 (Expense)
+[2] 2026-08-02 | Salary          | August salary             | +40000.00 (Income)
+[3] 2026-08-03 | Travel          | Bus pass                  | -500.00 (Expense)
+[4] 2026-08-05 | Food            | Groceries                 | -1200.00 (Expense)
+(4 record(s))
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 4
+
+-- Delete Record --
+Record ID to delete: 3
+Deleted: [3] 2026-08-03 | Travel          | Bus pass                  | -500.00 (Expense)
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 2
+[1] 2026-08-01 | Food            | Lunch at cafe             | -220.00 (Expense)
+[2] 2026-08-02 | Salary          | August salary             | +40000.00 (Income)
+[4] 2026-08-05 | Food            | Groceries                 | -1200.00 (Expense)
+(3 record(s))
+
+==================== PERSONAL EXPENSE MANAGER ====================
+ 1. Add Expense/Income
+ 2. View All Records
+ 3. Update a Record
+ 4. Delete a Record
+ 5. Filter by Category
+ 6. Filter by Type (Expense/Income)
+ 7. Filter by Date Range
+ 8. Search by Description Keyword
+ 9. Sort Records
+10. Summary: Category-wise Totals
+11. Summary: Month-wise Net
+12. Summary: Overall Balance
+ 0. Exit
+====================================================================
+
+Choose an option: 0
+Goodbye! Your data has been saved.
