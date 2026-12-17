@@ -123,6 +123,21 @@ Run the tests:
 python -m unittest discover -s tests -v
 ```
 
+## 📸 Project Screenshots
+
+### Application Balance Summary
+
+![Balance Summary](screenshots/balance-summary.png)
+
+### Automated Unit Test Results
+
+![Unit Test Results](screenshots/unit-tests.png)
+
+### Sample Application Session
+
+See the complete demo transcript: [demo_session_output.txt](screenshots/demo_session_output.txt)
+
+
 ### Test Coverage
 
 - Valid transaction creation
