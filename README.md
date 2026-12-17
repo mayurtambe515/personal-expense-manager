@@ -1,159 +1,185 @@
-# Personal Expense Manager
+# 💰 Personal Expense Manager
 
-A menu-driven, command-line personal finance tracker built in Python.
-It manages income and expense records with category tracking, filtering,
-searching, sorting, summary reports, and persistent JSON storage.
+A Python-based command-line application to manage personal income and expenses with category tracking, filtering, searching, sorting, and automated summary reports.
 
-Submitted for: **Learn Depth Academy — Machine Learning Internship, Track 1,
-Level-4 Python Project Challenge (Project #2 — Personal Expense Manager)**
+Built as part of the **Learn Depth Academy – Machine Learning Internship, Track 1, Level-4 Python Project Challenge (Project #2).**
 
 ---
 
-## Problem Statement
+## 🚀 Project Overview
 
-Individuals need a simple, reliable way to record and track their daily
-income and expenses, categorize spending, and generate summary reports —
-without relying on paid software. This project builds a fully offline,
-zero-cost console application that manages such records with proper
-validation, persistence, and reporting.
+Managing daily income and expenses is important for personal financial planning. This project provides a simple, free, and offline solution to record transactions, organize spending, and generate financial summaries.
 
-## Objective
+The application uses Python and JSON storage to maintain transaction records between application sessions.
 
-To build a functional, well-structured Python application that:
-- Records expense and income transactions with category, description,
-  date, and amount
-- Validates all user input and handles errors gracefully
-- Supports full CRUD (Create, Read, Update, Delete) operations
-- Allows filtering, searching, and sorting of records
-- Generates category-wise and month-wise summary reports
-- Persists all data to disk (JSON) between runs
+## ✨ Key Features
 
-## Features
+- **Create:** Add income and expense transactions.
+- **Read:** View all transaction records in a formatted ledger.
+- **Update:** Edit existing transaction details with partial updates.
+- **Delete:** Remove transactions using unique IDs.
+- **Filter:** Filter records by category, transaction type, and date range.
+- **Search:** Find transactions using description keywords.
+- **Sort:** Sort records by date, amount, or category.
+- **Reports:** Generate category-wise and month-wise summaries.
+- **Balance Summary:** Calculate total income, expenses, and net balance.
+- **JSON Persistence:** Automatically save and reload transaction data.
+- **Error Handling:** Handle invalid inputs and corrupted or missing data files.
+- **Custom Exceptions:** Provide specific error messages for different errors.
 
-- **Add** income/expense records with full validation
-- **View** all records in a formatted ledger
-- **Update** any field of an existing record (partial updates supported)
-- **Delete** records by ID
-- **Filter** by category, by type (Expense/Income), or by date range
-- **Search** records by keyword in the description
-- **Sort** records by date, amount, or category (ascending/descending)
-- **Category-wise** total spending report
-- **Month-wise** net (income − expense) report
-- **Overall balance** summary (total income, total expense, net balance)
-- Data is **persisted to JSON** and reloaded automatically on next run
-- Corrupt/missing data files are handled gracefully (won't crash the app)
-- Custom exception hierarchy for clear, specific error messages
+## 🛠️ Technologies Used
 
-## Technologies Used
+| Technology | Purpose |
+|---|---|
+| Python 3 | Core programming language |
+| JSON | Data storage and persistence |
+| datetime | Date validation and handling |
+| unittest | Automated testing |
+| collections.defaultdict | Summary aggregation |
 
-- **Python 3** (standard library only — zero-cost, no external dependencies)
-- `json` — data persistence
-- `datetime` — date validation
-- `unittest` — automated testing
-- `collections.defaultdict` — summary aggregation
+**Dependencies:** Python standard library only. No external packages required.
 
-## Project Structure
+## 📂 Project Structure
 
-```
+```text
 expense_manager/
-├── main.py                          # CLI entry point (menu-driven interface)
+├── main.py
 ├── expense_manager/
-│   ├── __init__.py                  # Package exports
-│   ├── models.py                    # Expense data model + validation
-│   ├── manager.py                   # ExpenseManager: CRUD, filter, sort, summary logic
-│   ├── storage.py                   # JSONStorage: file read/write persistence
-│   └── exceptions.py                # Custom exception classes
+│   ├── __init__.py
+│   ├── models.py
+│   ├── manager.py
+│   ├── storage.py
+│   └── exceptions.py
 ├── data/
-│   └── expenses.json                # Persisted data (auto-created on first run)
+│   └── expenses.json
 ├── tests/
-│   └── test_expense_manager.py      # 13 automated unit tests
+│   └── test_expense_manager.py
 ├── screenshots/
-│   └── demo_session_output.txt      # Sample run transcript (demo evidence)
+│   └── demo_session_output.txt
 ├── README.md
 └── PROJECT_REPORT.md
 ```
 
-## Installation / Setup Instructions
+## ⚙️ Installation and Setup
 
-1. Ensure **Python 3.8+** is installed (`python3 --version`).
-2. No external packages are required — the project uses only the
-   Python standard library.
-3. Download/copy the `expense_manager/` project folder to your machine.
-
-## How to Run the Project
-
-From the project root directory:
+### 1. Clone the repository
 
 ```bash
-python3 main.py
+git clone https://github.com/mayurtambe515/personal-expense-manager.git
 ```
 
-You will see a numbered menu. Enter the number corresponding to the
-action you want (e.g. `1` to add a record, `12` for balance summary,
-`0` to exit). Data is automatically saved to `data/expenses.json`
-after every add/update/delete operation, so your records persist
-across runs.
+### 2. Open the project directory
 
-### Example session
-
+```bash
+cd personal-expense-manager
 ```
+
+### 3. Check Python installation
+
+```bash
+python --version
+```
+
+Python 3.8 or above is required.
+
+### 4. Run the application
+
+```bash
+python main.py
+```
+
+No additional package installation is required.
+
+## ▶️ How to Use
+
+After running the application, a numbered menu appears.
+
+Choose the required operation by entering its menu number.
+
+Example transaction:
+
+```text
 Choose an option: 1
+
 Date (YYYY-MM-DD): 2026-08-01
 Category: Food
 Description: Lunch at cafe
 Amount: 180
 Type (Expense/Income): Expense
-Added successfully: [1] 2026-08-01 | Food | Lunch at cafe | -180.00 (Expense)
+
+Added successfully:
+[1] 2026-08-01 | Food | Lunch at cafe | -180.00 (Expense)
 ```
 
-## Testing Details
+Transaction data is automatically saved to `data/expenses.json` after add, update, and delete operations.
 
-Automated tests are written with Python's built-in `unittest` framework.
+## 🧪 Testing
 
-Run all tests from the project root:
+The project includes **13 automated unit tests** using Python's built-in `unittest` framework.
+
+Run the tests:
 
 ```bash
-python3 -m unittest discover -s tests -v
+python -m unittest discover -s tests -v
 ```
 
-**13 test cases** are included, covering:
-- Normal valid input (adding a record)
-- Invalid amount (negative, zero, non-numeric)
-- Invalid/malformed date format
-- Invalid transaction type
-- Missing/blank required fields (category, description)
-- Operations on non-existent record IDs (update/delete)
-- Duplicate-looking entries receiving unique IDs
+### Test Coverage
+
+- Valid transaction creation
+- Invalid amounts and date formats
+- Invalid transaction types
+- Missing or blank required fields
+- Update and delete operations
+- Unique transaction IDs
 - Partial record updates
-- Record deletion
-- Category filtering (case-insensitive)
-- Balance calculation correctness
+- Category filtering
+- Balance calculation
 - Data persistence across application restarts
 
-All 13 tests pass (`OK`, 0 failures, 0 errors).
+**Test Result:** All 13 tests pass (`0 failures, 0 errors`).
 
-A sample interactive session transcript is included at
-`screenshots/demo_session_output.txt`, showing add, view, filter,
-summary, update, and delete operations run end-to-end against a real
-menu session.
+A sample application session is available at:
 
-## Limitations
+`screenshots/demo_session_output.txt`
 
-- Command-line interface only (no GUI/web interface)
-- Single-user, local-only (no multi-user accounts or authentication)
-- No currency conversion — all amounts assumed to be in one currency
-- Date input must be typed in `YYYY-MM-DD` format
-- No undo function for deletions (deleted records are not recoverable
-  after saving)
+## ⚠️ Current Limitations
 
-## Future Improvements
+- Command-line interface only.
+- Single-user and local data storage.
+- No user authentication.
+- No currency conversion.
+- No undo functionality for deleted records.
 
-- Add a GUI (Tkinter) or web front-end (Flask)
-- Export reports to CSV/PDF
-- Add recurring transaction support (e.g. monthly subscriptions)
-- Add budget limits with alerts when a category exceeds a threshold
-- Multi-user support with login
-- Data visualization (charts for spending trends) using matplotlib
+## 🔮 Future Improvements
+
+- Develop a GUI using Tkinter or a web interface using Flask.
+- Export financial reports to CSV and PDF.
+- Add recurring transaction support.
+- Introduce budget limits and spending alerts.
+- Implement multi-user authentication.
+- Add spending charts and visual analytics using Matplotlib.
+
+## 🎯 Learning Outcomes
+
+Through this project, I practiced:
+
+- Python application development.
+- Object-oriented programming and modular code organization.
+- CRUD operations and data validation.
+- JSON-based file handling.
+- Exception handling.
+- Automated unit testing.
+- Basic financial data processing and reporting.
+
+## 👨‍💻 Author
+
+**Mayur Tambe**
+
+Computer Engineering Student | Full Stack + AI Developer
+
+- GitHub: [@mayurtambe515](https://github.com/mayurtambe515)
 
 ---
+
 *Built as part of the Learn Depth Academy Track 1 Python Project Challenge.*
+
